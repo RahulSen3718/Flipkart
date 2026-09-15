@@ -1,190 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login-Flipkart</title>
+    <title>Flipkart Register</title>
+    <link rel="icon" href="images/fk-default.png" type="image/x-icon">
     <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <script src="js/bootstrap.bundle.js"></script>
 </head>
-<body>
-    <div class="container-fluid">
-        <!-- navbar start -->
-         <div class="row">
-            <div class="col-sm-12">
-                <nav class="navbar navbar-expand-lg bg-body-tertiary">
-                    <div class="container-fluid">
-                      <a class="navbar-brand" href="index.html">
-                        <img src="images/logo.svg" alt="">
-                      </a>
-                      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                      </button>
-                      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                        <form class="d-flex w-50" role="search">
-                          <input class="form-control me-2" type="search" placeholder="Search for Products,Brands and More" aria-label="Search">
-                          
-                        </form>
-                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                          <li class="nav-item mx-3">
-                            <a class="nav-link active" aria-current="page" href="login.html"> <i class="fa-regular fa-user"></i> Login</a>
-                          </li>
-                          <li class="nav- item mx-3">
-                            <a class="nav-link active" href="#"> <i class="fa-solid fa-cart-shopping"></i> Cart</a>
-                          </li>
-                          <li class="nav-item mx-3">
-                            <a class="nav-link active" href="#"> <i class="fa-solid fa-burger"></i> Become a Seller</a>
-                          </li>
-                          
-                        </ul>
-                        
-                      </div>
-                    </div>
-                  </nav>
-            </div>
-         </div>
-         <!-- navbar end -->
 
-         <!-- register form start -->
-          <div class="row my-4">
-            <div class="col-sm-8 mx-auto "> 
-                <div class="row">
-                    <div class="col-sm-5 bg-primary text-light p-4">
-                        <h2 class="mt-3">Looks like you're new here!</h2>
-                        <p class="fs-5">Sign up with your Mobile Number<br/>Wishlist and Recommondation</p>
-                        <div class="text-center" style="margin-top: 200px;">
-                            <img src="images/login_img_c4a81e.png" alt="">
+<body class="fk-auth-page">
+
+    <header class="fk-header">
+        <div class="fk-header-inner">
+            <div class="fk-brand-wrap">
+                <a href="index.html" class="fk-logo-box text-decoration-none" aria-label="Flipkart Home">
+                    <img src="images/logo.svg" alt="Flipkart" class="fk-logo-img">
+                </a>
+            </div>
+            <div class="fk-search-container desktop-only">
+                <div class="fk-search-box">
+                    <div class="fk-search-prefix">
+                        <i class="fa-solid fa-magnifying-glass text-muted"></i>
+                    </div>
+                    <input type="text" class="fk-search-input" placeholder="Search for Products, Brands and More"
+                        aria-label="Search for products">
+                    <button class="fk-search-btn" type="button" aria-label="Submit Search">
+                        Search
+                    </button>
+                </div>
+            </div>
+            <nav class="fk-nav-actions">
+                <a href="index.html" class="fk-nav-link text-decoration-none">
+                    <i class="fa-solid fa-house"></i>
+                    <span class="desktop-text">Home</span>
+                </a>
+                <a href="login.html" class="fk-login-btn text-decoration-none">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Login</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-wrapper py-2 py-md-3">
+        <div class="fk-auth-card">
+            <div class="row g-0">
+                <!-- Left Banner (Blue Gradient) -->
+                <div class="col-md-5 fk-auth-banner">
+                    <div>
+                        <span class="badge bg-warning text-dark fw-bold mb-2">New Customer</span>
+                        <h2 class="fw-bold mb-2 fs-3">Looks like you're new here!</h2>
+                        <p class="text-white-50 fs-6 mb-0">Sign up with your details to get started and unlock special
+                            welcome perks on Flipkart</p>
+                    </div>
+                    <div class="text-center d-none d-md-block">
+                        <img src="images/login_img_c4a81e.png" alt="Register Graphic" class="img-fluid">
+                    </div>
+                    <div class="small text-white-50 mt-3 d-none d-md-block">
+                        <i class="fa-solid fa-gift text-warning me-1"></i> Get ₹250 welcome discount on 1st order
+                    </div>
+                </div>
+
+                <!-- Right Form Area -->
+                <div class="col-md-7 fk-auth-form">
+                    <form action="#" method="POST"
+                        onsubmit="event.preventDefault(); alert('Account Created Successfully! Welcome to Flipkart.'); window.location.href='index.html';">
+                        <h4 class="fw-bold mb-1 text-dark">Create an Account</h4>
+                        <p class="text-muted small mb-3">Please fill in your details to register</p>
+
+                        <div class="form-floating fk-form-floating mb-2">
+                            <input type="text" class="form-control" id="regName" placeholder="Your Name" required>
+                            <label for="regName">Full Name</label>
                         </div>
-                    </div>
-                    <div class="col-sm-7 p-4">
-                        <div class="form-floating mb-3 mt-4">
-                            <input type="email" class="form-control" id="name" placeholder="name@example.com">
-                            <label for="name">Enter Name</label>
-                        </div>       
-                            <div class="form-floating mb-3 mt-4">
-                                <input type="email" class="form-control" id="floatingPassword" placeholder="name@example.com">
-                                <label for="floatingPassword">Email/Mobile No.</label>
-                            </div>
-                            <div class="form-floating">
-                                <input type="password" class="form-control" id="pincode" placeholder="Pincode">
-                                <label for="pincode">Enter Pincode</label>
-                              </div>
-                          <div class="form-floating mt-4">
-                            <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
-                            <label for="floatingPassword">Password</label>
-                          </div>
-                          <div class="mt-4">
-                            <p class="myfont">By continuing, you agree to Flipkart's Terms of Use and Privacy Policy.</p>
-                            <button class="btn btn-danger w-100 py-3">Login</button>
-                          </div>
-                          <div class="text-center mt-4" style="margin-top: 160px; ">
-                            <a href="login.html" class="text-decoration-none " > Existing User? Log in</a>
-                          </div>
-                    </div>
+                        <div class="form-floating fk-form-floating mb-2">
+                            <input type="text" class="form-control" id="regEmailMobile" placeholder="name@example.com"
+                                required>
+                            <label for="regEmailMobile">Email or Mobile Number</label>
+                        </div>
+                        <div class="form-floating fk-form-floating mb-2">
+                            <input type="text" class="form-control" id="regPincode" placeholder="Delivery Pincode"
+                                maxlength="6" pattern="[0-9]{6}" required>
+                            <label for="regPincode">Delivery Pincode (6 digits)</label>
+                        </div>
+                        <div class="form-floating fk-form-floating mb-2">
+                            <input type="password" class="form-control" id="regPassword" placeholder="Set Password"
+                                minlength="6" required>
+                            <label for="regPassword">Set Password (min 6 characters)</label>
+                        </div>
+
+                        <p class="small text-muted mb-3">
+                            By continuing, you agree to Flipkart's <a href="#"
+                                class="text-primary text-decoration-none">Terms of Use</a> and <a href="#"
+                                class="text-primary text-decoration-none">Privacy Policy</a>.
+                        </p>
+
+                        <button type="submit" class="fk-checkout-btn w-100 py-2 py-md-3 mb-2 border-0">
+                            <i class="fa-solid fa-user-plus"></i> CREATE ACCOUNT
+                        </button>
+
+                        <div class="text-center pt-2 border-top">
+                            <span class="text-muted small">Existing User?</span>
+                            <a href="login.html" class="text-primary fw-bold text-decoration-none ms-1 small">
+                                Log in to your account
+                            </a>
+                        </div>
+                    </form>
                 </div>
             </div>
-
-          </div>
-          <!-- login form end -->
-
-         
-               <!-- footer start -->
-               <div class="row bg-dark text-light p-5 myfont border-bottom border-secondary">
-                <div class="col-sm-7 border-end border-secondary">
-                  <div class="row">
-                    <div class="col-sm-3">
-                      <h6 class="text-secondary">ABOUT</h6>
-                      <a href="" class="text-decoration-none text-light">Contact Us</a><br/>
-                      <a href="" class="text-decoration-none text-light">About Us</a><br/>
-                      <a href="" class="text-decoration-none text-light">Careers</a><br/>
-                      <a href="" class="text-decoration-none text-light">Flipkart Stories</a><br/>
-                      <a href="" class="text-decoration-none text-light">Press</a><br/>
-                      <a href="" class="text-decoration-none text-light">Corporate Information</a><br/>
-
-                
-                    </div>
-                    <div class="col-sm-3">
-                      <h6 class="text-secondary">GROUP COMPANIES</h6>
-                      <a href="" class="text-decoration-none text-light">Myntra</a><br/>
-                      <a href="" class="text-decoration-none text-light">Cleartrip</a><br/>
-                      <a href="" class="text-decoration-none text-light">Shopsy</a><br/>
-                    </div>
-                    <div class="col-sm-3">
-                      <h6 class="text-secondary">HELP</h6>
-                      <a href="" class="text-decoration-none text-light">Payments</a><br/>
-                      <a href="" class="text-decoration-none text-light">Shipping</a><br/>
-                      <a href="" class="text-decoration-none text-light">Cancellation & Return</a><br/>
-                      <a href="" class="text-decoration-none text-light">FAQ</a><br/>
-                    </div>
-                    <div class="col-sm-3">
-                      <h6 class="text-secondary">CONSUMER POLICY</h6>
-                      <a href="" class="text-decoration-none text-light">Cancellation & Return</a><br/>
-                      <a href="" class="text-decoration-none text-light">Terms of Use</a><br/>
-                      <a href="" class="text-decoration-none text-light">Secuirity</a><br/>
-                      <a href="" class="text-decoration-none text-light">Privacy</a><br/>
-                      <a href="" class="text-decoration-none text-light">Sitemap</a><br/>
-                      <a href="" class="text-decoration-none text-light">Grievance Redressal</a><br/>
-                      <a href="" class="text-decoration-none text-light">EPR Compliance</a><br/>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-sm-5">
-                  <div class="row">
-                   <div class="col-sm-6">
-                    <h6 class="text-secondary">MAIL US</h6>
-                    <a href="" class="text-decoration-none text-light">Flipkart Internet Pivate,</a><br/>
-                    <a href="" class="text-decoration-none text-light">Buildings Alysis, Begonilla&</a><br/>
-                    <a href="" class="text-decoration-none text-light">Flipkart</a><br/>
-                    <a href="" class="text-decoration-none text-light"> Flipkart Private</a><br/>
-                    <a href="" class="text-decoration-none text-light">Indigo</a><br/><br/><br/><br/>
-
-                    <h6 class=" text-secondary">SOCIAL:</h6>
-                    <i class="fa-brands fa-facebook p-2"></i>
-                    <i class="fa-brands fa-x-twitter p-2"></i>
-                    <i class="fa-brands fa-youtube p-2"></i>
-
-                   </div>
-                   <div class="col-sm-6">
-                      <h6 class="text-secondary">Registered Office Address</h6>
-                      <p>Flipkart Internet Private Limited,<br>Buliding Alyssa,Begonia & <br>Clove Embassy Tech village,
-                        <br>Bengluru,560103, <br>Karnataka,India <br>CIN:U51109kA2012PTC066107
-                        <br>Telephone:044-45614700/044-67415800</p>
-                    </div>
-                   </div>
-                </div>
-
-              </div>
-
-              <div class="row bg-dark text-light myfont py-4 px-5">
-                <div class="col-sm-8">
-                  <div class="row">
-                    <div class="col">
-                      <i class="fa-solid fa-burger text-warning"></i>  Become to Seller
-                    </div>
-                    <div class="col">
-                      <i class="fa-solid fa-rectangle-ad text-warning"></i>  Advertise
-                    </div>
-                    <div class="col">
-                      <i class="fa-solid fa-gift text-warning"></i>  Gift Card
-                    </div>
-                    <div class="col">
-                      <i class="fa-regular fa-circle-question text-warning"></i>  Help Center
-                    </div>
-                    <div class="col">
-                       &copy; 2007-2024 Flipkart.com
-                    </div>
-                  </div>
-                </div>
-                <div class="col-sm-4">
-                  <img src="images/payment-method-c454fb.svg" alt="">
-                </div>
-              </div>
-             
-                <!-- footer end -->
+        </div>
+    </main>
 
 
-    </div>
+    <script src="js/bootstrap.bundle.js"></script>
 </body>
+
 </html>

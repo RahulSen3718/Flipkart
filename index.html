@@ -1,868 +1,1145 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flipkart</title>
+    <link rel="icon" href="images/fk-default.png" type="image/x-icon">
     <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <script src="js/bootstrap.bundle.js"></script>
 </head>
+
 <body>
-    <div class="container-fluid">
-        <!-- navbar start -->
-         <div class="row">
-            <div class="col-sm-12">
-                <nav class="navbar navbar-expand-lg bg-body-tertiary">
-                    <div class="container-fluid">
-                      <a class="navbar-brand" href="index.html">
-                        <img src="images/logo.svg" alt="">
-                      </a>
-                      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                      </button>
-                      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                        <form class="d-flex w-50" role="search">
-                          <input class="form-control me-2" type="search" placeholder="Search for Products,Brands and More" aria-label="Search">
-                          
-                        </form>
-                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                          <li class="nav-item mx-3">
-                            <a class="nav-link active" aria-current="page" href="login.html"> <i class="fa-regular fa-user"></i> Login</a>
-                          </li>
-                          <li class="nav- item mx-3">
-                            <a class="nav-link active" href="#"> <i class="fa-solid fa-cart-shopping"></i> Cart</a>
-                          </li>
-                          <li class="nav-item mx-3">
-                            <a class="nav-link active" href="#"> <i class="fa-solid fa-burger"></i> Become a Seller</a>
-                          </li>
-                          
-                        </ul>
-                        
-                      </div>
-                    </div>
-                  </nav>
-            </div>
-         </div>
-         <!-- navbar end -->
-
-         <!-- category start -->
-          <div class="row d-flex justify-content-around mt-3">
-            <div class="col-sm-1 text-center"><img src="images/categories/asset 17.png" alt="">Grocery</div>
-            <div class="col-sm-1 text-center"><img src="images/categories/asset 18.png" alt="">Mobiles</div>
-            <div class="col-sm-1 text-center"><img src="images/categories/asset 19.png" alt="">Fashion</div>
-            <div class="col-sm-1 text-center"><img src="images/categories/asset 20.png" alt="">Electronics</div>
-            <div class="col-sm-1 text-center"><img src="images/categories/asset 21.jpeg" alt="">Home&Furniture</div>
-            <div class="col-sm-1 text-center"><img src="images/categories/asset 22.jpeg" alt="">Appliances</div>
-            <div class="col-sm-1 text-center"><img src="images/categories/asset 23.png" alt="">FlightBookings</div>
-            <div class="col-sm-1 text-center"><img src="images/categories/asset 24.png" alt="">Beauty,Toys&More</div>
-            <div class="col-sm-1 text-center"><img src="images/categories/asset 25.png" alt="">TwoWheelers</div>
-            
-          </div>
-         <!-- category end -->
-
-
-         <!-- slider start -->
-          <div class="row mt-4">
-            <div class="col-sm-12">
-              <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
-                <div class="carousel-inner">
-                  <div class="carousel-item active">
-                    <img src="images/slider/s1.jpg" class="d-block w-100" alt="...">
-                  </div>
-                  <div class="carousel-item">
-                    <img src="images/slider/s2.jpg" class="d-block w-100" alt="...">
-                  </div>
-                  <div class="carousel-item">
-                    <img src="images/slider11.jpg" class="d-block w-100" alt="...">
-                  </div>
-                  <div class="carousel-item">
-                    <img src="images/slider22.jpg" class="d-block w-100" alt="...">
-                  </div>
-                  <div class="carousel-item">
-                    <img src="images/slider33.jpg" class="d-block w-100" alt="...">
-                  </div>
-                  <div class="carousel-item">
-                    <img src="images/slider44.png" class="d-block w-100" alt="...">
-                  </div>
-                  
-                </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
-                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                  <span class="visually-hidden">Previous</span>
+    <header class="fk-header">
+        <div class="fk-header-inner">
+            <div class="fk-brand-wrap">
+                <button class="fk-menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#fkMobileMenu" aria-controls="fkMobileMenu" aria-label="Open Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
                 </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
-                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                  <span class="visually-hidden">Next</span>
+                <a href="index.html" class="fk-logo-box text-decoration-none" aria-label="Flipkart Home">
+                    <img src="images/logo.svg" alt="Flipkart" class="fk-logo-img">
+                </a>
+            </div>
+
+            <div class="fk-search-container desktop-only">
+                <div class="fk-search-box">
+                    <div class="fk-search-prefix">
+                        <i class="fa-solid fa-magnifying-glass text-muted"></i>
+                    </div>
+                    <input type="text" class="fk-search-input" placeholder="Search for Products, Brands and More"
+                        aria-label="Search for products">
+                    <button class="fk-search-btn" type="button" aria-label="Submit Search">
+                        Search
+                    </button>
+                </div>
+            </div>
+
+            <nav class="fk-nav-actions">
+                <!-- Login Link -->
+                <div class="dropdown">
+                    <a href="login.html" class="fk-login-btn text-decoration-none">
+                        <i class="fa-regular fa-user"></i>
+                        <span class="desktop-text">Login</span>
+                    </a>
+                </div>
+
+                <!-- Wishlist Link -->
+                <a href="#" class="fk-nav-link text-decoration-none d-none d-sm-inline-flex" title="Wishlist"
+                    aria-label="Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="desktop-text">Wishlist</span>
+                    <span class="fk-badge wishlist-count-badge" style="display: none;">0</span>
+                </a>
+
+                <!-- Cart Link with Drawer Trigger -->
+                <a href="#" class="fk-nav-link text-decoration-none open-cart-trigger" title="Cart"
+                    aria-label="Shopping Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="desktop-text">Cart</span>
+                    <span class="fk-badge cart-count-badge" style="display: none;">0</span>
+                </a>
+
+                <!-- Become a Seller (Desktop Only) -->
+                <a href="#" class="fk-nav-link text-decoration-none d-none d-xl-inline-flex">
+                    <i class="fa-solid fa-store"></i>
+                    <span>Become a Seller</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="fk-mobile-search-row">
+            <div class="fk-search-box">
+                <input type="text" class="fk-search-input" placeholder="Search products, brands and deals..."
+                    aria-label="Search products on mobile">
+                <button class="fk-search-btn" type="button" aria-label="Submit Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
                 </button>
-              </div>
-
-
             </div>
-          </div>
+        </div>
+    </header>
 
-
-          <!-- slider end -->
-
-          <!-- electronics start -->
-           <div class="row mt-4">
-            <div class="col-sm-10">
-              <div class="row my-2">
-                <div class="col-sm-6">
-                  <h2>Best of Electronics</h2>
+    <div class="offcanvas offcanvas-start fk-offcanvas" tabindex="-1" id="fkMobileMenu"
+        aria-labelledby="fkMobileMenuLabel">
+        <div class="offcanvas-header fk-offcanvas-header">
+            <div class="fk-user-profile-header">
+                <div class="fk-user-avatar">
+                    <i class="fa-solid fa-user"></i>
                 </div>
-                <div class="col-sm-6 text-end">
-                  <button class="btn  btn-primary rounded-circle">&gt;</button>
+                <div>
+                    <h6 class="mb-0 fw-bold" id="fkMobileMenuLabel">Hello, Guest</h6>
+                    <small class="text-white-50"><a href="login.html" class="text-white text-decoration-underline">Login
+                            & Sign Up</a></small>
                 </div>
-              </div>
-              <div class="row">
-                <div class="col">
-                  <div class="card p-2">
-                    <img src="images/electronics/monitor.jpeg" height="180vh" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text text-center ">
-                        Lenovo L-Series
-                        <br/>
-                        <b>From &#8377; 29,999</b>
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <div class="col">
-                  <div class="card p-2">
-                    <img src="images/electronics/oneplus-buds.jpeg" height="180vh" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text text-center ">
-                         One Plus Airdops
-                        <br/>
-                        <b>From &#8377; 1,999</b>
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <div class="col">
-                  <div class="card p-2">
-                    <img src="images/electronics/projector.jpeg" height="180vh" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text text-center">
-                        Protronics Beam
-                        <br/>
-                        <b>From &#8377; 20,999</b>
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <div class="col">
-                  <div class="card p-2">
-                    <img src="images/electronics/watch.jpeg" height="180vh" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text text-center">
-                        BOAT Watch
-                        <br/>
-                        <b>From &#8377; 2,999</b>
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <div class="col">
-                  <div class="card p-2">
-                    <img src="images/electronics/watch2.jpeg" height="180vh" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text text-center">
-                        Apple Watch
-                        <br/>
-                        <b>From &#8377; 26,999</b>
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
             </div>
-            <div class="col-sm-2">
-              <img src="images/airindia.jpg" alt="" class="img-fluid">
-
-            </div>
-           </div>
-
-
-
-           <!-- electronics end -->
-
-
-           <!-- Toys,Food&More start-->
-           <div class="row mt-4">
-            <div class="col-sm-12">
-              <div class="row my-2">
-                <div class="col-sm-6">
-                  <h2>Food,Toys & More</h2>
-                </div>
-                <div class="col-sm-6 text-end">
-                  <button class="btn  btn-primary rounded-circle">&gt;</button>
-                </div>
-              </div>
-            <div class="row">
-              <div class="col">
-                <div class="card p-2">
-                  <img src="images/beauty_toys/books.jpeg" height="180vh" class="card-img-top" alt="...">
-                  <div class="card-body">
-                    <p class="card-text text-center">
-                      Power of Mind
-                      <br/>
-                      <b>Up to 40% off</b>
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div class="col">
-                <div class="card p-2">
-                  <img src="images/beauty_toys/coffee_powder.jpeg" height="180vh" class="card-img-top" alt="...">
-                  <div class="card-body">
-                    <p class="card-text text-center">
-                      Coffee
-                      <br/>
-                      <b>From &#8377; 250</b>
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div class="col">
-                <div class="card p-2">
-                  <img src="images/beauty_toys/microphone.jpeg" height="180vh" class="card-img-top" alt="...">
-                  <div class="card-body">
-                    <p class="card-text text-center">
-                      Microphone
-                      <br/>
-                      <b>Up to 70% off</b>
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div class="col">
-                <div class="card p-2">
-                  <img src="images/beauty_toys/push-up-bar.jpeg" height="180vh" class="card-img-top" alt="...">
-                  <div class="card-body">
-                    <p class="card-text text-center">
-                      Gym Essentials
-                      <br/>
-                      <b>From &#8377; 1,999</b>
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div class="col">
-                <div class="card p-2">
-                  <img src="images/beauty_toys/puzzle.jpeg" height="180vh" class="card-img-top" alt="...">
-                  <div class="card-body">
-                    <p class="card-text text-center">
-                      Quick Earth Puzzle
-                      <br/>
-                      <b>Up to 60% off</b>
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div class="col">
-                <div class="card p-2">
-                  <img src="images/beauty_toys/toy.jpeg" height="180vh" class="card-img-top" alt="...">
-                  <div class="card-body">
-                    <p class="card-text text-center">
-                       Soft Toys
-                      <br/>
-                      <b>Up to 70% off</b>
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div class="col">
-                <div class="card p-2">
-                  <img src="images/beauty_toys/tredmil.jpeg" height="180vh" class="card-img-top" alt="...">
-                  <div class="card-body">
-                    <p class="card-text text-center">
-                       F8 Treadmill 3.2HP
-                      <br/>
-                      <b>From &#8377; 69,999</b>
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Toys,Food&More end -->
-
-
-            <!-- Winter Esential start -->
-            <div class="row mt-4">
-              <div class="col-sm-4">
-                <div class="row my-2">
-                  <div class="col-sm-6">
-                    <h5>Winter Essential for you</h5>
-                  </div>
-                  <div class="col-sm-6 text-end">
-                    <button class="btn btn-primary rounded-circle">&gt;</button>
-                  </div>
-                </div>
-                <div class="row"> 
-                 <div class="col-sm-6">
-                  <div class="card p-2">
-                    <img src="images/shopping (1).webp" height="275vh" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text text-center">Print Hoddie<br />
-                        <b>From &#8377;740</b>
-                      </p>
-                    </div>
-                  </div>
-                 </div>
-                 <div class="col-sm-6">
-                  <div class="card p-2">
-                    <img src="images/shopping (2).webp" height="275vh" class="card-img-top" alt="...">
-                    <div class="card-body">
-                      <p class="card-text text-center">Unisex Charcoal jacket<br />
-                        <b>From &#8377;2,475</b>
-                      </p>
-                    </div>
-                  </div>
-                 </div>
-                </div>
-                <div class="row mt-4">
-                  <div class="col-sm-6">
-                    <div class="card p-2">
-                      <img src="images/shopping (3).webp" height="275vh" class="card-img-top" alt="...">
-                      <div class="card-body">
-                        <p class="card-text text-center">Sweatshirt<br />
-                          <b>From &#8377;599</b>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="col-sm-6">
-                    <div class="card p-2">
-                      <img src="images/shopping.webp" height="275vh" class="card-img-top" alt="...">
-                      <div class="card-body">
-                        <p class="card-text text-center">The Roadster Lifestyle<br />
-                          <b>From &#8377;835</b>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="col-sm-8">
-                <img src="images/best-selling-phone.jpg"  alt="" class="img-fluid h-100">
-              </div>
-             </div>  
-            
-              <!--Winter Eseential end  -->
-
-
-
-              <!-- top stories start -->
-               <div class="row mt-2 py-5 mybg">
-                 <div class="col-sm-12">
-                  <h5>Top Stories:Brand Directory</h5>
-                  <p class="myfont">
-                    MOST SEARCHED FOR ON FLIPKART 
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none ext-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                  </p>
-                  
-                  <p class="myfont">
-                    MOBILES
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                  </p>  
-                 
-                  <p class="myfont">
-                    CAMERA
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                  </p>
-                 
-                  <p class="myfont">
-                   LAPTOP 
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                  </p>
-                  
-                  <p class="myfont">
-                    FOOTWEAR
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                  
-                  </p>  
-                  
-                  <p class="myfont">
-                    GROCERY
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                    <a href="" class="text-decoration-none text-secondory">IPhone16</a>
-                  </p>  
-                  <h5>Flipkart:The One-stop Shopping Destination</h5>
-                  <p class=myfont>
-                    E-commerce is revolutionizing the way we all shop in India. Why do you want to hop from one store to another in search of the latest phone when you can find it on the Internet in a single click? Not only mobiles. Flipkart houses everything you can possibly imagine, from trending electronics like laptops, tablets, smartphones, and mobile accessories to in-vogue fashion staples like shoes, clothing and lifestyle accessories; from modern furniture like sofa sets, dining tables, and wardrobes to appliances that make your life easy like washing machines, TVs, ACs, mixer grinder juicers and other time-saving kitchen and small appliances; from home furnishings like cushion covers, mattresses and bedsheets to toys and musical instruments, we got them all covered. You name it, and you can stay assured about finding them all here. For those of you with erratic working hours, Flipkart is your best bet. Shop in your PJs, at night or in the wee hours of the morning. This e-commerce never shuts down.E-commerce is revolutionizing the way we all shop in India. Why do you want to hop from one store to another in search of the latest phone when you can find it on the Internet in a single click? Not only mobiles. Flipkart houses everything you can possibly imagine, from trending electronics like laptops, tablets, smartphones, and mobile accessories to in-vogue fashion staples like shoes, clothing and lifestyle accessories; from modern furniture like sofa sets, dining tables, and wardrobes to appliances that make your life easy like washing machines, TVs, ACs, mixer grinder juicers and other time-saving kitchen and small appliances; from home furnishings like cushion covers, mattresses and bedsheets to toys and musical instruments, we got them all covered. You name it, and you can stay assured about finding them all here. For those of you with erratic working hours, Flipkart is your best bet. Shop in your PJs, at night or in the wee hours of the morning. This e-commerce never shuts down.  
-                  </p>
-                  <h5>Flipkart Plus</h5>
-                  <p class="myfont">
-                    E-commerce is revolutionizing the way we all shop in India. Why do you want to hop from one store to another in search of the latest phone when you can find it on the Internet in a single click? Not only mobiles. Flipkart houses everything you can possibly imagine, from trending electronics like laptops, tablets, smartphones, and mobile accessories to in-vogue fashion staples like shoes, clothing and lifestyle accessories; from modern furniture like sofa sets, dining tables, and wardrobes to appliances that make your life easy like washing machines, TVs, ACs, mixer grinder juicers and other time-saving kitchen and small appliances; from home furnishings like cushion covers, mattresses and bedsheets to toys and musical instruments, we got them all covered. You name it, and you can stay assured about finding them all here. For those of you with erratic working hours, Flipkart is your best bet. Shop in your PJs, at night or in the wee hours of the morning. This e-commerce never down. <br/><br/><br/><br/>
-
-
-
-
-
-
-
-
-
-                    E-commerce is revolutionizing the way we all shop in India. Why do you want to hop from one store to another -<BR/>
-                      Search of the latest phone when you can find it on the Internet in a single click?<BR/>
-                    Everything you can possibly imagine, from trending .<br/>
-                    Smartphones, and mobile accessories to in-vogue fashion .<br/>
-                    Modern furniture like sofa sets, dining tables, and wardrobes to appliances that make your life easy like washing.<br/> Machines, TVs, ACs, mixer grinder juicers and other time-saving kitchen and small appliances; <br/>
-                    Like cushion covers, mattresses and bedsheets to toys and musical instruments, 
-                    We got them all covered. You name it, and you can stay assured about finding them all here. For those of you with Erratic working hours, Flipkart is your best bet. Shop in your PJs, at night or in the wee hours of the morning. This E-commerce never shuts down. 
-                  </p>
-                  <h5>No Cost EMI</h5>
-                  <P class="myfont">
-                    E-commerce is revolutionizing the way we all shop in India. Why do you want to hop from one store to another in search of the latest phone when you can find it on the Internet in a single click? Not only mobiles. Flipkart houses everything you can possibly imagine, from trending electronics like laptops, tablets, smartphones, and mobile accessories to in-vogue fashion staples like shoes, clothing and lifestyle accessories; from modern furniture like sofa sets, dining tables, and wardrobes to appliances that make your life easy like washing machines, TVs, ACs, mixer grinder juicers and other time-saving kitchen and small appliances; from home furnishings like cushion covers, mattresses and bedsheets to toys and musical instruments, we got them all covered. You name it, and you can stay assured about finding them all here. For those of you with erratic working hours, Flipkart is your best bet. Shop in your PJs, at night or in the wee hours of the morning. This e-commerce never shuts down. 
-                  </P>
-                  <h5>EMI and Debit Cards</h5>
-                  <p class="myfont">
-                    E-commerce is revolutionizing the way we all shop in India. Why do you want to hop from one store to another in search of the latest phone when you can find it on the Internet in a single click? Not only mobiles. Flipkart houses everything you can possibly imagine, from trending electronics like laptops, tablets, smartphones, and mobile accessories to in-vogue fashion staples like shoes, clothing and lifestyle accessories; from modern furniture like sofa sets, dining tables, and wardrobes to appliances that make your life easy like washing machines, TVs, ACs, mixer grinder juicers and other time-saving kitchen and small appliances; from home furnishings like cushion covers, mattresses and bedsheets to toys and musical instruments, we got them all covered. You name it, and you can stay assured about finding them all here. For those of you with erratic working hours, Flipkart is your best bet. Shop in your PJs, at night or in the wee hours of the morning. This e-commerce never shuts down. 
-                  </p>
-                 </div>
-               </div>
-               <!-- top stories end -->
-
-               <!-- footer start -->
-                <div class="row bg-dark text-light p-5 myfont border-bottom border-secondary">
-                  <div class="col-sm-7 border-end border-secondary">
-                    <div class="row">
-                      <div class="col-sm-3">
-                        <h6 class="text-secondary">ABOUT</h6>
-                        <a href="" class="text-decoration-none text-light">Contact Us</a><br/>
-                        <a href="" class="text-decoration-none text-light">About Us</a><br/>
-                        <a href="" class="text-decoration-none text-light">Careers</a><br/>
-                        <a href="" class="text-decoration-none text-light">Flipkart Stories</a><br/>
-                        <a href="" class="text-decoration-none text-light">Press</a><br/>
-                        <a href="" class="text-decoration-none text-light">Corporate Information</a><br/>
-
-                  
-                      </div>
-                      <div class="col-sm-3">
-                        <h6 class="text-secondary">GROUP COMPANIES</h6>
-                        <a href="" class="text-decoration-none text-light">Myntra</a><br/>
-                        <a href="" class="text-decoration-none text-light">Cleartrip</a><br/>
-                        <a href="" class="text-decoration-none text-light">Shopsy</a><br/>
-                      </div>
-                      <div class="col-sm-3">
-                        <h6 class="text-secondary">HELP</h6>
-                        <a href="" class="text-decoration-none text-light">Payments</a><br/>
-                        <a href="" class="text-decoration-none text-light">Shipping</a><br/>
-                        <a href="" class="text-decoration-none text-light">Cancellation & Return</a><br/>
-                        <a href="" class="text-decoration-none text-light">FAQ</a><br/>
-                      </div>
-                      <div class="col-sm-3">
-                        <h6 class="text-secondary">CONSUMER POLICY</h6>
-                        <a href="" class="text-decoration-none text-light">Cancellation & Return</a><br/>
-                        <a href="" class="text-decoration-none text-light">Terms of Use</a><br/>
-                        <a href="" class="text-decoration-none text-light">Secuirity</a><br/>
-                        <a href="" class="text-decoration-none text-light">Privacy</a><br/>
-                        <a href="" class="text-decoration-none text-light">Sitemap</a><br/>
-                        <a href="" class="text-decoration-none text-light">Grievance Redressal</a><br/>
-                        <a href="" class="text-decoration-none text-light">EPR Compliance</a><br/>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="col-sm-5">
-                    <div class="row">
-                     <div class="col-sm-6">
-                      <h6 class="text-secondary">MAIL US</h6>
-                      <a href="" class="text-decoration-none text-light">Flipkart Internet Pivate,</a><br/>
-                      <a href="" class="text-decoration-none text-light">Buildings Alysis, Begonilla&</a><br/>
-                      <a href="" class="text-decoration-none text-light">Flipkart</a><br/>
-                      <a href="" class="text-decoration-none text-light"> Flipkart Private</a><br/>
-                      <a href="" class="text-decoration-none text-light">Indigo</a><br/><br/><br/><br/>
-
-                      <h6 class=" text-secondary">SOCIAL:</h6>
-                      <i class="fa-brands fa-facebook p-2"></i>
-                      <i class="fa-brands fa-x-twitter p-2"></i>
-                      <i class="fa-brands fa-youtube p-2"></i>
-
-                     </div>
-                     <div class="col-sm-6">
-                        <h6 class="text-secondary">Registered Office Address</h6>
-                        <p>Flipkart Internet Private Limited,<br>Buliding Alyssa,Begonia & <br>Clove Embassy Tech village,
-                          <br>Bengluru,560103, <br>Karnataka,India <br>CIN:U51109kA2012PTC066107
-                          <br>Telephone:044-45614700/044-67415800</p>
-                      </div>
-                     </div>
-                  </div>
-
-                </div>
-
-                <div class="row bg-dark text-light myfont py-4 px-5">
-                  <div class="col-sm-8">
-                    <div class="row">
-                      <div class="col">
-                        <i class="fa-solid fa-burger text-warning"></i>  Become to Seller
-                      </div>
-                      <div class="col">
-                        <i class="fa-solid fa-rectangle-ad text-warning"></i>  Advertise
-                      </div>
-                      <div class="col">
-                        <i class="fa-solid fa-gift text-warning"></i>  Gift Card
-                      </div>
-                      <div class="col">
-                        <i class="fa-regular fa-circle-question text-warning"></i>  Help Center
-                      </div>
-                      <div class="col">
-                         &copy; 2007-2024 Flipkart.com
-                      </div>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <img src="images/payment-method-c454fb.svg" alt="">
-                  </div>
-                </div>
-                <!-- footer end -->
-
-
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+            <ul class="fk-offcanvas-list">
+                <li class="fk-offcanvas-item">
+                    <a href="index.html" class="fk-offcanvas-link">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li class="fk-offcanvas-item">
+                    <a href="#electronicsSection" class="fk-offcanvas-link" data-bs-dismiss="offcanvas">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>All Categories</span>
+                    </a>
+                </li>
+                <li class="fk-offcanvas-item">
+                    <a href="#" class="fk-offcanvas-link open-cart-trigger" data-bs-dismiss="offcanvas">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>My Cart</span>
+                    </a>
+                </li>
+                <li class="fk-offcanvas-item">
+                    <a href="#" class="fk-offcanvas-link">
+                        <i class="fa-regular fa-heart"></i>
+                        <span>My Wishlist</span>
+                    </a>
+                </li>
+                <li class="fk-offcanvas-item">
+                    <a href="#" class="fk-offcanvas-link">
+                        <i class="fa-solid fa-box-open"></i>
+                        <span>My Orders</span>
+                    </a>
+                </li>
+                <li class="fk-offcanvas-item">
+                    <a href="#" class="fk-offcanvas-link">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>Flipkart Plus Zone</span>
+                    </a>
+                </li>
+                <li class="fk-offcanvas-item">
+                    <a href="#" class="fk-offcanvas-link">
+                        <i class="fa-solid fa-gift"></i>
+                        <span>Gift Cards</span>
+                    </a>
+                </li>
+                <li class="fk-offcanvas-item">
+                    <a href="#" class="fk-offcanvas-link">
+                        <i class="fa-solid fa-store"></i>
+                        <span>Become a Seller</span>
+                    </a>
+                </li>
+                <li class="fk-offcanvas-item">
+                    <a href="#" class="fk-offcanvas-link">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>Help Center & 24x7 Customer Care</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
     </div>
+
+    <main class="main-wrapper">
+        <div class="fk-categories-wrapper">
+            <div class="fk-categories-strip" role="navigation" aria-label="Product Categories">
+                <div class="fk-cat-item" role="button" tabindex="0" data-cat="grocery">
+                    <div class="fk-cat-img-box">
+                        <img src="images/categories/asset 17.png" alt="Grocery">
+                    </div>
+                    <span class="fk-cat-label">Grocery</span>
+                </div>
+                <div class="fk-cat-item" role="button" tabindex="0" data-cat="mobiles">
+                    <div class="fk-cat-img-box">
+                        <img src="images/categories/asset 18.png" alt="Mobiles">
+                    </div>
+                    <span class="fk-cat-label">Mobiles</span>
+                </div>
+                <div class="fk-cat-item" role="button" tabindex="0" data-cat="fashion">
+                    <div class="fk-cat-img-box">
+                        <img src="images/categories/asset 19.png" alt="Fashion">
+                    </div>
+                    <span class="fk-cat-label">Fashion</span>
+                </div>
+                <div class="fk-cat-item" role="button" tabindex="0" data-cat="electronics">
+                    <div class="fk-cat-img-box">
+                        <img src="images/categories/asset 20.png" alt="Electronics">
+                    </div>
+                    <span class="fk-cat-label">Electronics</span>
+                </div>
+                <div class="fk-cat-item" role="button" tabindex="0" data-cat="home">
+                    <div class="fk-cat-img-box">
+                        <img src="images/categories/asset 21.jpeg" alt="Home & Furniture">
+                    </div>
+                    <span class="fk-cat-label">Home & Furniture</span>
+                </div>
+                <div class="fk-cat-item" role="button" tabindex="0" data-cat="appliances">
+                    <div class="fk-cat-img-box">
+                        <img src="images/categories/asset 22.jpeg" alt="Appliances">
+                    </div>
+                    <span class="fk-cat-label">Appliances</span>
+                </div>
+                <div class="fk-cat-item" role="button" tabindex="0" data-cat="travel">
+                    <div class="fk-cat-img-box">
+                        <img src="images/categories/asset 23.png" alt="Flight Bookings">
+                    </div>
+                    <span class="fk-cat-label">Travel & Flights</span>
+                </div>
+                <div class="fk-cat-item" role="button" tabindex="0" data-cat="beauty">
+                    <div class="fk-cat-img-box">
+                        <img src="images/categories/asset 24.png" alt="Beauty, Toys & More">
+                    </div>
+                    <span class="fk-cat-label">Beauty & Toys</span>
+                </div>
+                <div class="fk-cat-item" role="button" tabindex="0" data-cat="vehicles">
+                    <div class="fk-cat-img-box">
+                        <img src="images/categories/asset 25.png" alt="Two Wheelers">
+                    </div>
+                    <span class="fk-cat-label">Two Wheelers</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="fk-banner-container">
+            <div id="carouselExampleAutoplaying" class="carousel slide fk-carousel" data-bs-ride="carousel"
+                data-bs-interval="3500">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="3"
+                        aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="4"
+                        aria-label="Slide 5"></button>
+                    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="5"
+                        aria-label="Slide 6"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/slider/s1.jpg" class="d-block w-100" alt="Special Festive Offers">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/slider/s2.jpg" class="d-block w-100" alt="Super Brand Deals">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/slider11.jpg" class="d-block w-100" alt="Trending Electronics Sale">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/slider22.jpg" class="d-block w-100" alt="Fashion Fest">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/slider33.jpg" class="d-block w-100" alt="Home Decor Mega Deals">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/slider44.png" class="d-block w-100" alt="Exclusive Smartphone Launches">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="prev" aria-label="Previous Slide">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="next" aria-label="Next Slide">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="fk-trust-strip">
+            <div class="fk-trust-item">
+                <div class="fk-trust-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <div class="fk-trust-text">
+                    <h6>100% Genuine</h6>
+                    <p>Direct from verified brands</p>
+                </div>
+            </div>
+            <div class="fk-trust-item">
+                <div class="fk-trust-icon">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+                <div class="fk-trust-text">
+                    <h6>Express Delivery</h6>
+                    <p>Free delivery on orders above ₹499</p>
+                </div>
+            </div>
+            <div class="fk-trust-item">
+                <div class="fk-trust-icon">
+                    <i class="fa-solid fa-rotate-left"></i>
+                </div>
+                <div class="fk-trust-text">
+                    <h6>7-Day Returns</h6>
+                    <p>Hassle-free instant replacement</p>
+                </div>
+            </div>
+            <div class="fk-trust-item">
+                <div class="fk-trust-icon">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <div class="fk-trust-text">
+                    <h6>24x7 Support</h6>
+                    <p>Dedicated customer helpline</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="fk-filter-bar">
+            <div class="fk-filter-label">
+                <i class="fa-solid fa-sliders"></i> Filters:
+            </div>
+            <button class="fk-filter-pill active" data-filter="all">All Deals</button>
+            <button class="fk-filter-pill" data-filter="top-rated"><i class="fa-solid fa-star text-warning"></i> 4.3★ &
+                Above</button>
+            <button class="fk-filter-pill" data-filter="under-1000">Under ₹1,000</button>
+            <button class="fk-filter-pill" data-filter="discount-50">Min 50% Off</button>
+            <button class="fk-filter-pill" data-filter="electronics">Electronics</button>
+            <button class="fk-filter-pill" data-filter="fashion">Fashion</button>
+            <button class="fk-filter-pill" data-filter="lifestyle">Beauty & Sports</button>
+        </div>
+
+        <section class="fk-section-card" id="electronicsSection">
+            <div class="fk-section-header">
+                <div class="fk-section-title-wrap">
+                    <h2 class="fk-section-title mb-0">Best of Electronics</h2>
+                    <span class="fk-deal-timer"><i class="fa-regular fa-clock"></i> 18h 42m left</span>
+                </div>
+                <a href="#" class="fk-view-all-btn text-decoration-none">
+                    VIEW ALL <i class="fa-solid fa-chevron-right fs-6"></i>
+                </a>
+            </div>
+
+            <div class="fk-grid-with-side">
+                <!-- Product Grid (5 Col Desktop, 4 Col Laptop, 3 Col Tablet, 2 Col Mobile) -->
+                <div class="fk-product-grid fk-cols-5">
+                    <!-- Product 1 -->
+                    <div class="fk-product-card" data-title="Lenovo L-Series 27-inch FHD IPS Monitor with USB-C"
+                        data-price="29999" data-original-price="44990" data-img="images/electronics/monitor.jpeg"
+                        data-rating="4.4" data-reviews="3,412" data-discount="33% OFF" data-category="electronics">
+                        <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <span class="fk-discount-tag">33% OFF</span>
+                        <div class="fk-product-img-wrap">
+                            <img src="images/electronics/monitor.jpeg" alt="Lenovo L-Series 27-inch IPS Monitor">
+                            <button class="fk-quickview-btn" type="button">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                        <div class="fk-product-info">
+                            <h3 class="fk-product-title">Lenovo L-Series 27-inch FHD IPS Monitor with USB-C</h3>
+                            <div class="fk-product-rating-row">
+                                <span class="fk-rating-badge">4.4 <i class="fa-solid fa-star"></i></span>
+                                <span class="fk-rating-count">(3,412)</span>
+                                <span class="fk-assured-tag">✦ Assured</span>
+                            </div>
+                            <div class="fk-price-row">
+                                <span class="fk-current-price">&#8377;29,999</span>
+                                <span class="fk-original-price">&#8377;44,990</span>
+                                <span class="fk-discount-percent">33% off</span>
+                            </div>
+                            <button class="fk-add-cart-btn" type="button">
+                                <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="fk-product-card" data-title="OnePlus Nord Buds 2 TWS with ANC 25dB & Deep Bass"
+                        data-price="1999" data-original-price="4999" data-img="images/electronics/oneplus-buds.jpeg"
+                        data-rating="4.3" data-reviews="18,920" data-discount="60% OFF" data-category="electronics">
+                        <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <span class="fk-discount-tag">60% OFF</span>
+                        <div class="fk-product-img-wrap">
+                            <img src="images/electronics/oneplus-buds.jpeg" alt="OnePlus Nord Buds 2 TWS">
+                            <button class="fk-quickview-btn" type="button">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                        <div class="fk-product-info">
+                            <h3 class="fk-product-title">OnePlus Nord Buds 2 TWS with ANC 25dB & Deep Bass</h3>
+                            <div class="fk-product-rating-row">
+                                <span class="fk-rating-badge">4.3 <i class="fa-solid fa-star"></i></span>
+                                <span class="fk-rating-count">(18,920)</span>
+                                <span class="fk-assured-tag">✦ Assured</span>
+                            </div>
+                            <div class="fk-price-row">
+                                <span class="fk-current-price">&#8377;1,999</span>
+                                <span class="fk-original-price">&#8377;4,999</span>
+                                <span class="fk-discount-percent">60% off</span>
+                            </div>
+                            <button class="fk-add-cart-btn" type="button">
+                                <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="fk-product-card" data-title="Portronics Beem 410 Smart LED 1080P Projector"
+                        data-price="20999" data-original-price="39999" data-img="images/electronics/projector.jpeg"
+                        data-rating="4.2" data-reviews="1,180" data-discount="47% OFF" data-category="electronics">
+                        <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <span class="fk-discount-tag">47% OFF</span>
+                        <div class="fk-product-img-wrap">
+                            <img src="images/electronics/projector.jpeg" alt="Portronics Beem 410 Smart Projector">
+                            <button class="fk-quickview-btn" type="button">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                        <div class="fk-product-info">
+                            <h3 class="fk-product-title">Portronics Beem 410 Smart LED 1080P Projector</h3>
+                            <div class="fk-product-rating-row">
+                                <span class="fk-rating-badge">4.2 <i class="fa-solid fa-star"></i></span>
+                                <span class="fk-rating-count">(1,180)</span>
+                                <span class="fk-assured-tag">✦ Assured</span>
+                            </div>
+                            <div class="fk-price-row">
+                                <span class="fk-current-price">&#8377;20,999</span>
+                                <span class="fk-original-price">&#8377;39,999</span>
+                                <span class="fk-discount-percent">47% off</span>
+                            </div>
+                            <button class="fk-add-cart-btn" type="button">
+                                <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="fk-product-card" data-title="boAt Wave Sigma 2.01\" HD Display BT Calling Smartwatch"
+                        data-price="2999" data-original-price="6990" data-img="images/electronics/watch.jpeg"
+                        data-rating="4.1" data-reviews="9,410" data-discount="57% OFF" data-category="electronics">
+                        <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <span class="fk-discount-tag">57% OFF</span>
+                        <div class="fk-product-img-wrap">
+                            <img src="images/electronics/watch.jpeg" alt="boAt Wave Sigma Smartwatch">
+                            <button class="fk-quickview-btn" type="button">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                        <div class="fk-product-info">
+                            <h3 class="fk-product-title">boAt Wave Sigma 2.01" HD Display BT Calling Smartwatch</h3>
+                            <div class="fk-product-rating-row">
+                                <span class="fk-rating-badge">4.1 <i class="fa-solid fa-star"></i></span>
+                                <span class="fk-rating-count">(9,410)</span>
+                                <span class="fk-assured-tag">✦ Assured</span>
+                            </div>
+                            <div class="fk-price-row">
+                                <span class="fk-current-price">&#8377;2,999</span>
+                                <span class="fk-original-price">&#8377;6,990</span>
+                                <span class="fk-discount-percent">57% off</span>
+                            </div>
+                            <button class="fk-add-cart-btn" type="button">
+                                <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="fk-product-card" data-title="Apple Watch SE (2nd Gen) GPS 44mm Retina Display"
+                        data-price="26999" data-original-price="32900" data-img="images/electronics/watch2.jpeg"
+                        data-rating="4.7" data-reviews="7,820" data-discount="18% OFF" data-category="electronics">
+                        <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <span class="fk-discount-tag">18% OFF</span>
+                        <div class="fk-product-img-wrap">
+                            <img src="images/electronics/watch2.jpeg" alt="Apple Watch SE GPS 44mm">
+                            <button class="fk-quickview-btn" type="button">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                        <div class="fk-product-info">
+                            <h3 class="fk-product-title">Apple Watch SE (2nd Gen) GPS 44mm Retina Display</h3>
+                            <div class="fk-product-rating-row">
+                                <span class="fk-rating-badge">4.7 <i class="fa-solid fa-star"></i></span>
+                                <span class="fk-rating-count">(7,820)</span>
+                                <span class="fk-assured-tag">✦ Assured</span>
+                            </div>
+                            <div class="fk-price-row">
+                                <span class="fk-current-price">&#8377;26,999</span>
+                                <span class="fk-original-price">&#8377;32,900</span>
+                                <span class="fk-discount-percent">18% off</span>
+                            </div>
+                            <button class="fk-add-cart-btn" type="button">
+                                <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fk-side-banner">
+                    <img src="images/airindia.jpg" alt="Air India Flight Specials" class="img-fluid">
+                </div>
+            </div>
+        </section>
+
+        <section class="fk-section-card" id="toysFoodSection">
+            <div class="fk-section-header">
+                <div class="fk-section-title-wrap">
+                    <h2 class="fk-section-title mb-0">Beauty, Food, Toys & More</h2>
+                    <span class="fk-deal-timer"><i class="fa-solid fa-bolt"></i> Up to 70% Off</span>
+                </div>
+                <a href="#" class="fk-view-all-btn text-decoration-none">
+                    VIEW ALL <i class="fa-solid fa-chevron-right fs-6"></i>
+                </a>
+            </div>
+
+            <div class="fk-product-grid fk-cols-4">
+                <!-- Item 1 -->
+                <div class="fk-product-card" data-title="The Power of Your Subconscious Mind - Bestseller"
+                    data-price="149" data-original-price="250" data-img="images/beauty_toys/books.jpeg"
+                    data-rating="4.6" data-reviews="34,210" data-discount="40% OFF" data-category="lifestyle">
+                    <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <span class="fk-discount-tag">40% OFF</span>
+                    <div class="fk-product-img-wrap">
+                        <img src="images/beauty_toys/books.jpeg" alt="The Power of Your Subconscious Mind Book">
+                        <button class="fk-quickview-btn" type="button">
+                            <i class="fa-solid fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="fk-product-info">
+                        <h3 class="fk-product-title">The Power of Your Subconscious Mind - Bestseller</h3>
+                        <div class="fk-product-rating-row">
+                            <span class="fk-rating-badge">4.6 <i class="fa-solid fa-star"></i></span>
+                            <span class="fk-rating-count">(34,210)</span>
+                        </div>
+                        <div class="fk-price-row">
+                            <span class="fk-current-price">&#8377;149</span>
+                            <span class="fk-original-price">&#8377;250</span>
+                            <span class="fk-discount-percent">40% off</span>
+                        </div>
+                        <button class="fk-add-cart-btn" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="fk-product-card" data-title="Nescafe Gold Blend Premium Instant Roasted Coffee 100g"
+                    data-price="250" data-original-price="335" data-img="images/beauty_toys/coffee_powder.jpeg"
+                    data-rating="4.5" data-reviews="8,190" data-discount="25% OFF" data-category="lifestyle">
+                    <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <span class="fk-discount-tag">25% OFF</span>
+                    <div class="fk-product-img-wrap">
+                        <img src="images/beauty_toys/coffee_powder.jpeg" alt="Premium Roasted Coffee Powder">
+                        <button class="fk-quickview-btn" type="button">
+                            <i class="fa-solid fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="fk-product-info">
+                        <h3 class="fk-product-title">Nescafe Gold Blend Premium Instant Roasted Coffee 100g</h3>
+                        <div class="fk-product-rating-row">
+                            <span class="fk-rating-badge">4.5 <i class="fa-solid fa-star"></i></span>
+                            <span class="fk-rating-count">(8,190)</span>
+                        </div>
+                        <div class="fk-price-row">
+                            <span class="fk-current-price">&#8377;250</span>
+                            <span class="fk-original-price">&#8377;335</span>
+                            <span class="fk-discount-percent">25% off</span>
+                        </div>
+                        <button class="fk-add-cart-btn" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="fk-product-card" data-title="Professional Studio USB Condenser Mic with Arm Stand"
+                    data-price="1499" data-original-price="4999" data-img="images/beauty_toys/microphone.jpeg"
+                    data-rating="4.3" data-reviews="4,510" data-discount="70% OFF" data-category="electronics">
+                    <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <span class="fk-discount-tag">70% OFF</span>
+                    <div class="fk-product-img-wrap">
+                        <img src="images/beauty_toys/microphone.jpeg" alt="Studio Condenser Microphone">
+                        <button class="fk-quickview-btn" type="button">
+                            <i class="fa-solid fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="fk-product-info">
+                        <h3 class="fk-product-title">Professional Studio USB Condenser Mic with Arm Stand</h3>
+                        <div class="fk-product-rating-row">
+                            <span class="fk-rating-badge">4.3 <i class="fa-solid fa-star"></i></span>
+                            <span class="fk-rating-count">(4,510)</span>
+                        </div>
+                        <div class="fk-price-row">
+                            <span class="fk-current-price">&#8377;1,499</span>
+                            <span class="fk-original-price">&#8377;4,999</span>
+                            <span class="fk-discount-percent">70% off</span>
+                        </div>
+                        <button class="fk-add-cart-btn" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="fk-product-card" data-title="Heavy Duty Push Up Bars & Calisthenics Equipment Stand"
+                    data-price="999" data-original-price="1999" data-img="images/beauty_toys/push-up-bar.jpeg"
+                    data-rating="4.2" data-reviews="2,890" data-discount="50% OFF" data-category="lifestyle">
+                    <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <span class="fk-discount-tag">50% OFF</span>
+                    <div class="fk-product-img-wrap">
+                        <img src="images/beauty_toys/push-up-bar.jpeg" alt="Home Gym Push Up Bars">
+                        <button class="fk-quickview-btn" type="button">
+                            <i class="fa-solid fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="fk-product-info">
+                        <h3 class="fk-product-title">Heavy Duty Push Up Bars & Calisthenics Equipment Stand</h3>
+                        <div class="fk-product-rating-row">
+                            <span class="fk-rating-badge">4.2 <i class="fa-solid fa-star"></i></span>
+                            <span class="fk-rating-count">(2,890)</span>
+                        </div>
+                        <div class="fk-price-row">
+                            <span class="fk-current-price">&#8377;999</span>
+                            <span class="fk-original-price">&#8377;1,999</span>
+                            <span class="fk-discount-percent">50% off</span>
+                        </div>
+                        <button class="fk-add-cart-btn" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="fk-product-card" data-title="Quick Earth 1000 Pieces Educational World Map Puzzle"
+                    data-price="399" data-original-price="999" data-img="images/beauty_toys/puzzle.jpeg"
+                    data-rating="4.4" data-reviews="1,670" data-discount="60% OFF" data-category="lifestyle">
+                    <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <span class="fk-discount-tag">60% OFF</span>
+                    <div class="fk-product-img-wrap">
+                        <img src="images/beauty_toys/puzzle.jpeg" alt="Quick Earth 1000pc Puzzle">
+                        <button class="fk-quickview-btn" type="button">
+                            <i class="fa-solid fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="fk-product-info">
+                        <h3 class="fk-product-title">Quick Earth 1000 Pieces Educational World Map Puzzle</h3>
+                        <div class="fk-product-rating-row">
+                            <span class="fk-rating-badge">4.4 <i class="fa-solid fa-star"></i></span>
+                            <span class="fk-rating-count">(1,670)</span>
+                        </div>
+                        <div class="fk-price-row">
+                            <span class="fk-current-price">&#8377;399</span>
+                            <span class="fk-original-price">&#8377;999</span>
+                            <span class="fk-discount-percent">60% off</span>
+                        </div>
+                        <button class="fk-add-cart-btn" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="fk-product-card" data-title="Ultra Soft Plush Giant Teddy Bear Toy 4 Feet" data-price="699"
+                    data-original-price="1999" data-img="images/beauty_toys/toy.jpeg" data-rating="4.5"
+                    data-reviews="12,480" data-discount="65% OFF" data-category="lifestyle">
+                    <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <span class="fk-discount-tag">65% OFF</span>
+                    <div class="fk-product-img-wrap">
+                        <img src="images/beauty_toys/toy.jpeg" alt="Plush Giant Teddy Soft Toy">
+                        <button class="fk-quickview-btn" type="button">
+                            <i class="fa-solid fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="fk-product-info">
+                        <h3 class="fk-product-title">Ultra Soft Plush Giant Teddy Bear Toy 4 Feet</h3>
+                        <div class="fk-product-rating-row">
+                            <span class="fk-rating-badge">4.5 <i class="fa-solid fa-star"></i></span>
+                            <span class="fk-rating-count">(12,480)</span>
+                        </div>
+                        <div class="fk-price-row">
+                            <span class="fk-current-price">&#8377;699</span>
+                            <span class="fk-original-price">&#8377;1,999</span>
+                            <span class="fk-discount-percent">65% off</span>
+                        </div>
+                        <button class="fk-add-cart-btn" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="fk-product-card" data-title="Fitline F8 Motorized 3.2HP Peak Foldable Treadmill"
+                    data-price="69999" data-original-price="129000" data-img="images/beauty_toys/tredmil.jpeg"
+                    data-rating="4.3" data-reviews="980" data-discount="45% OFF" data-category="lifestyle">
+                    <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <span class="fk-discount-tag">45% OFF</span>
+                    <div class="fk-product-img-wrap">
+                        <img src="images/beauty_toys/tredmil.jpeg" alt="F8 Motorized Treadmill 3.2HP">
+                        <button class="fk-quickview-btn" type="button">
+                            <i class="fa-solid fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="fk-product-info">
+                        <h3 class="fk-product-title">Fitline F8 Motorized 3.2HP Peak Foldable Treadmill</h3>
+                        <div class="fk-product-rating-row">
+                            <span class="fk-rating-badge">4.3 <i class="fa-solid fa-star"></i></span>
+                            <span class="fk-rating-count">(980)</span>
+                        </div>
+                        <div class="fk-price-row">
+                            <span class="fk-current-price">&#8377;69,999</span>
+                            <span class="fk-original-price">&#8377;1,29,000</span>
+                            <span class="fk-discount-percent">45% off</span>
+                        </div>
+                        <button class="fk-add-cart-btn" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="fk-product-card" data-title="6mm Extra Thick Anti-Skid Eco Friendly Yoga Mat"
+                    data-price="499" data-original-price="1199" data-img="images/beauty_toys/yoga-mat.jpeg"
+                    data-rating="4.4" data-reviews="6,340" data-discount="55% OFF" data-category="lifestyle">
+                    <button class="fk-wishlist-btn" title="Add to Wishlist" aria-label="Add to Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <span class="fk-discount-tag">55% OFF</span>
+                    <div class="fk-product-img-wrap">
+                        <img src="images/beauty_toys/yoga-mat.jpeg" alt="Anti-Skid Eco-Friendly Yoga Mat">
+                        <button class="fk-quickview-btn" type="button">
+                            <i class="fa-solid fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="fk-product-info">
+                        <h3 class="fk-product-title">6mm Extra Thick Anti-Skid Eco Friendly Yoga Mat</h3>
+                        <div class="fk-product-rating-row">
+                            <span class="fk-rating-badge">4.4 <i class="fa-solid fa-star"></i></span>
+                            <span class="fk-rating-count">(6,340)</span>
+                        </div>
+                        <div class="fk-price-row">
+                            <span class="fk-current-price">&#8377;499</span>
+                            <span class="fk-original-price">&#8377;1,199</span>
+                            <span class="fk-discount-percent">55% off</span>
+                        </div>
+                        <button class="fk-add-cart-btn" type="button">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="fk-section-card fk-winter-section" id="winterSection">
+            <div class="fk-winter-wrapper">
+                <!-- Left: Winter Essential 2x2 Grid -->
+                <div class="fk-winter-left">
+                    <div class="fk-winter-header">
+                        <h2 class="fk-winter-title mb-0">Winter Essential for you</h2>
+                        <button class="fk-winter-arrow-btn" aria-label="Explore Winter Essentials"
+                            title="Explore Winter Essentials" type="button">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="fk-winter-grid">
+                        <!-- Winter Card 1 -->
+                        <div class="fk-product-card fk-winter-card" data-title="Print Hoddie" data-price="740"
+                            data-original-price="1999" data-img="images/shopping (1).webp" data-rating="4.2"
+                            data-reviews="8,210" data-discount="63% OFF" data-category="fashion" title="Print Hoddie">
+                            <div class="fk-winter-img-wrap">
+                                <img src="images/shopping (1).webp" alt="Print Hoddie">
+                            </div>
+                            <div class="fk-winter-info">
+                                <div class="fk-winter-card-title">Print Hoddie</div>
+                                <div class="fk-winter-card-price">From <b>&#8377;740</b></div>
+                            </div>
+                        </div>
+
+                        <!-- Winter Card 2 -->
+                        <div class="fk-product-card fk-winter-card" data-title="Unisex Charcoal jacket"
+                            data-price="2475" data-original-price="4999" data-img="images/shopping (2).webp"
+                            data-rating="4.4" data-reviews="4,190" data-discount="50% OFF" data-category="fashion"
+                            title="Unisex Charcoal jacket">
+                            <div class="fk-winter-img-wrap">
+                                <img src="images/shopping (2).webp" alt="Unisex Charcoal jacket">
+                            </div>
+                            <div class="fk-winter-info">
+                                <div class="fk-winter-card-title">Unisex Charcoal jacket</div>
+                                <div class="fk-winter-card-price">From <b>&#8377;2,475</b></div>
+                            </div>
+                        </div>
+
+                        <!-- Winter Card 3 -->
+                        <div class="fk-product-card fk-winter-card" data-title="Casual Sweatshirt" data-price="599"
+                            data-original-price="1999" data-img="images/shopping (3).webp" data-rating="4.1"
+                            data-reviews="11,200" data-discount="70% OFF" data-category="fashion"
+                            title="Casual Sweatshirt">
+                            <div class="fk-winter-img-wrap">
+                                <img src="images/shopping (3).webp" alt="Casual Sweatshirt">
+                            </div>
+                            <div class="fk-winter-info">
+                                <div class="fk-winter-card-title">Casual Sweatshirt</div>
+                                <div class="fk-winter-card-price">From <b>&#8377;599</b></div>
+                            </div>
+                        </div>
+
+                        <!-- Winter Card 4 -->
+                        <div class="fk-product-card fk-winter-card" data-title="The Roadster Lifestyle" data-price="835"
+                            data-original-price="2399" data-img="images/shopping.webp" data-rating="4.3"
+                            data-reviews="15,840" data-discount="65% OFF" data-category="fashion"
+                            title="The Roadster Lifestyle">
+                            <div class="fk-winter-img-wrap">
+                                <img src="images/shopping.webp" alt="The Roadster Lifestyle">
+                            </div>
+                            <div class="fk-winter-info">
+                                <div class="fk-winter-card-title">The Roadster Lifestyle</div>
+                                <div class="fk-winter-card-price">From <b>&#8377;835</b></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Side Promo Banner -->
+                <div class="fk-winter-banner">
+                    <img src="images/best-selling-phone.jpg" alt="Top Selling Smartphones on Flipkart"
+                        class="img-fluid">
+                </div>
+            </div>
+        </section>
+
+        <section class="fk-section-card bg-white mt-4 p-4">
+            <h5 class="fw-bold mb-3" style="font-size: 15px; color: var(--fk-text-primary);">
+                <i class="fa-solid fa-compass text-primary me-2"></i> Top Stories: Brand Directory
+            </h5>
+            <div class="text-secondary small lh-base">
+                <p class="mb-2">
+                    <strong class="text-dark">MOST SEARCHED FOR ON FLIPKART:</strong>
+                    <a href="#" class="text-muted text-decoration-none hover-primary">iPhone 16</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">iPhone 16 Pro</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Samsung Galaxy S24</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">OnePlus 12</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">MacBook Air M3</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Smart TVs</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Air Conditioners</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Running Shoes</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Watches</a>
+                </p>
+                <p class="mb-2">
+                    <strong class="text-dark">MOBILES & TABLETS:</strong>
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Redmi Note 13</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Realme 12 Pro</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">POCO X6</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Vivo V30</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">iPad 10th Gen</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Samsung Tab S9</a>
+                </p>
+                <p class="mb-2">
+                    <strong class="text-dark">ELECTRONICS & APPLIANCES:</strong>
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Sony Soundbars</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">LG Front Load Washers</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Dell XPS Laptops</a> |
+                    <a href="#" class="text-muted text-decoration-none hover-primary">Canon DSLR Cameras</a>
+                </p>
+            </div>
+
+            <hr class="my-3 text-muted">
+
+            <div class="text-secondary small lh-base">
+                <h6 class="fw-bold text-dark mt-3">Flipkart: The One-Stop Online Shopping Destination</h6>
+                <p>E-commerce is revolutionizing the way we all shop in India. Flipkart houses everything you can
+                    possibly imagine, from trending electronics like laptops, smartphones, and accessories to in-vogue
+                    fashion staples like footwear and apparel. Shop 24x7 from the comfort of your home with secure
+                    payments, easy returns, and fast delivery across India.</p>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade fk-quickview-modal" id="fkQuickViewModal" tabindex="-1"
+        aria-labelledby="fkQuickViewModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-0">
+                    <div class="row g-4 align-items-center">
+                        <!-- Left: Gallery -->
+                        <div class="col-md-5">
+                            <div class="fk-qv-gallery">
+                                <div class="fk-qv-main-img-box">
+                                    <img id="qvModalImg" src="images/fk-default.png" alt="Product Preview">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right: Details -->
+                        <div class="col-md-7">
+                            <div class="fk-qv-details">
+                                <div class="fk-qv-pills-row">
+                                    <span class="fk-qv-badge bg-success text-white" id="qvModalDiscount">40% OFF</span>
+                                    <span class="fk-qv-badge bg-primary text-white">✦ Flipkart Assured</span>
+                                    <span class="fk-qv-badge bg-light text-dark"><i
+                                            class="fa-solid fa-truck text-success"></i> Free Delivery</span>
+                                </div>
+
+                                <h3 id="qvModalTitle">Product Name Title</h3>
+
+                                <div class="d-flex align-items-center gap-2 mb-2">
+                                    <span class="fk-rating-badge" id="qvModalRating">4.4 <i
+                                            class="fa-solid fa-star"></i></span>
+                                    <span class="text-muted small" id="qvModalReviews">(3,412 Ratings & Reviews)</span>
+                                </div>
+
+                                <div class="fk-qv-price-box">
+                                    <div class="d-flex align-items-baseline gap-2">
+                                        <span class="fs-3 fw-bold text-dark" id="qvModalCurrentPrice">₹0</span>
+                                        <span class="text-muted text-decoration-line-through small"
+                                            id="qvModalOriginalPrice">₹0</span>
+                                        <span class="text-success fw-bold small" id="qvModalDiscountPercent">0%
+                                            off</span>
+                                    </div>
+                                    <small class="text-muted">Inclusive of all taxes. EMI starts from
+                                        ₹450/month.</small>
+                                </div>
+
+                                <!-- Key Highlights -->
+                                <ul class="fk-qv-features-list">
+                                    <li><i class="fa-solid fa-circle-check"></i> 1 Year Manufacturer Warranty Included
+                                    </li>
+                                    <li><i class="fa-solid fa-circle-check"></i> 7 Days Replacement Policy from delivery
+                                    </li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Cash on Delivery available for eligible
+                                        pin codes</li>
+                                </ul>
+
+                                <!-- Delivery Pincode Checker -->
+                                <div class="fk-qv-delivery-box">
+                                    <span class="small fw-bold text-secondary"><i
+                                            class="fa-solid fa-location-dot text-primary"></i> Deliver to:</span>
+                                    <input type="text" class="fk-qv-pincode-input" id="qvPincodeInput"
+                                        placeholder="Enter Pincode" maxlength="6" value="560103">
+                                    <button type="button" class="btn btn-sm btn-outline-primary fw-bold"
+                                        id="qvPincodeCheckBtn">Check</button>
+                                    <span id="qvDeliveryEstimate" class="small text-success fw-semibold ms-1">Delivery
+                                        by Tomorrow!</span>
+                                </div>
+
+                                <!-- Actions -->
+                                <div class="fk-qv-actions">
+                                    <button class="fk-qv-btn-cart" id="qvAddToCartBtn" type="button">
+                                        <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                                    </button>
+                                    <button class="fk-qv-btn-buy" id="qvBuyNowBtn" type="button">
+                                        <i class="fa-solid fa-bolt"></i> Buy Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="offcanvas offcanvas-end fk-cart-offcanvas" tabindex="-1" id="fkCartOffcanvas"
+        aria-labelledby="fkCartOffcanvasLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title fw-bold" id="fkCartOffcanvasLabel">
+                <i class="fa-solid fa-cart-shopping text-primary me-2"></i> My Shopping Bag
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between p-3">
+            <div id="cartItemsList" class="overflow-auto flex-grow-1 mb-3 pe-1">
+                <!-- Dynamically Populated via JS -->
+            </div>
+            <div class="border-top pt-3">
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">Total MRP:</span>
+                    <span id="cartTotalPrice" class="fw-bold">₹0</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">Discount on MRP:</span>
+                    <span id="cartTotalDiscount" class="text-success fw-bold">- ₹0</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">Delivery Charges:</span>
+                    <span class="text-success fw-bold"><i class="fa-solid fa-tag"></i> FREE</span>
+                </div>
+                <div class="d-flex justify-content-between border-top pt-2 mb-3">
+                    <span class="fw-bold fs-5 text-dark">Total Amount:</span>
+                    <span id="cartFinalAmount" class="fw-bold fs-5 text-primary">₹0</span>
+                </div>
+                <button class="fk-checkout-btn" id="fkCheckoutBtn" type="button">
+                    <i class="fa-solid fa-bolt"></i> PLACE ORDER
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <nav class="fk-mobile-bottom-nav d-md-none" aria-label="Mobile Bottom Navigation">
+        <a href="index.html" class="fk-bottom-nav-item active text-decoration-none">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="#electronicsSection" class="fk-bottom-nav-item text-decoration-none">
+            <i class="fa-solid fa-border-all"></i>
+            <span>Categories</span>
+        </a>
+        <a href="#" class="fk-bottom-nav-item text-decoration-none open-cart-trigger">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Cart</span>
+            <span class="fk-badge cart-count-badge" style="display: none; top: 2px; right: 18px;">0</span>
+        </a>
+        <a href="#" class="fk-bottom-nav-item text-decoration-none">
+            <i class="fa-regular fa-bell"></i>
+            <span>Alerts</span>
+        </a>
+        <a href="login.html" class="fk-bottom-nav-item text-decoration-none">
+            <i class="fa-regular fa-user"></i>
+            <span>Account</span>
+        </a>
+    </nav>
+
+    <footer class="fk-footer-main">
+        <div class="fk-footer-grid">
+            <div class="fk-footer-links-grid">
+                <div class="fk-footer-col">
+                    <h6>ABOUT</h6>
+                    <a href="#">Contact Us</a>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Flipkart Stories</a>
+                    <a href="#">Press</a>
+                    <a href="#">Corporate Information</a>
+                </div>
+                <div class="fk-footer-col">
+                    <h6>GROUP COMPANIES</h6>
+                    <a href="#">Myntra</a>
+                    <a href="#">Cleartrip</a>
+                    <a href="#">Shopsy</a>
+                </div>
+                <div class="fk-footer-col">
+                    <h6>HELP</h6>
+                    <a href="#">Payments</a>
+                    <a href="#">Shipping</a>
+                    <a href="#">Cancellation & Returns</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Report Infringement</a>
+                </div>
+                <div class="fk-footer-col">
+                    <h6>CONSUMER POLICY</h6>
+                    <a href="#">Cancellation & Returns</a>
+                    <a href="#">Terms Of Use</a>
+                    <a href="#">Security</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Sitemap</a>
+                    <a href="#">Grievance Redressal</a>
+                    <a href="#">EPR Compliance</a>
+                </div>
+            </div>
+
+            <div class="fk-footer-address-grid">
+                <div class="fk-footer-col">
+                    <h6>MAIL US:</h6>
+                    <p class="text-white-50 lh-sm mb-3">
+                        Flipkart Internet Private Limited,<br>
+                        Buildings Alyssa, Begonia & Clove Embassy Tech Village,<br>
+                        Outer Ring Road, Devarabeesanahalli Village,<br>
+                        Bengaluru, 560103, Karnataka, India
+                    </p>
+                    <h6>SOCIAL:</h6>
+                    <div class="d-flex gap-3 fs-5 mt-2">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="fk-footer-col">
+                    <h6>REGISTERED OFFICE:</h6>
+                    <p class="text-white-50 lh-sm mb-2">
+                        Flipkart Internet Private Limited,<br>
+                        Buildings Alyssa, Begonia & Clove Embassy Tech Village,<br>
+                        Bengaluru, 560103, Karnataka, India<br>
+                        CIN: U51109KA2012PTC066107<br>
+                        Telephone: 044-45614700 / 044-67415800
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="fk-footer-bottom">
+            <div class="fk-footer-bottom-items">
+                <div class="fk-footer-bottom-item">
+                    <i class="fa-solid fa-store"></i>
+                    <span>Become a Seller</span>
+                </div>
+                <div class="fk-footer-bottom-item">
+                    <i class="fa-solid fa-rectangle-ad"></i>
+                    <span>Advertise</span>
+                </div>
+                <div class="fk-footer-bottom-item">
+                    <i class="fa-solid fa-gift"></i>
+                    <span>Gift Cards</span>
+                </div>
+                <div class="fk-footer-bottom-item">
+                    <i class="fa-regular fa-circle-question"></i>
+                    <span>Help Center</span>
+                </div>
+            </div>
+            <div class="text-white-50">
+                &copy; 2007-2026 Flipkart.com
+            </div>
+            <div>
+                <img src="images/payment-method-c454fb.svg" alt="Secure Payment Methods Accepted" class="img-fluid"
+                    style="max-height: 28px;">
+            </div>
+        </div>
+    </footer>
+
+    <div id="fkToastContainer" class="fk-toast-container"></div>
+
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/main.js"></script>
 </body>
+
 </html>
