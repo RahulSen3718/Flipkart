@@ -1,6 +1,6 @@
 # 🛒 Flipkart Web Clone
 
-A modern, fully responsive, and interactive frontend clone of **Flipkart** built with **HTML5, CSS3, Bootstrap 5, and Vanilla JavaScript**.
+A modern, fully responsive, and interactive frontend clone of **Flipkart** built with **HTML5, CSS3, Bootstrap 5, and JavaScript**.
 
 ---
 
